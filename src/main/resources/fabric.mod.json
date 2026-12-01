@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "luckyoneblock",
+  "version": "${version}",
+  "name": "Lucky One Block",
+  "description": "Mod de Lucky One Block para Minecraft Java 26.3. Somente no servidor; clientes vanilla podem entrar.",
+  "authors": ["Lucky One Block"],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": ["br.luckyoneblock.LuckyOneBlock"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
